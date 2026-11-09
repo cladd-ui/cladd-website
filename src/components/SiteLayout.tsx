@@ -18,6 +18,7 @@ import { LogoXIcon } from './icons/LogoXIcon';
 import { MoonIcon } from './icons/MoonIcon';
 import { SidebarIcon } from './icons/SidebarIcon';
 import { SunIcon } from './icons/SunIcon';
+import { PromoBanner } from './PromoBanner';
 import { SearchDialog } from './SearchDialog';
 import { SidebarProvider, useSidebar } from './SidebarContext';
 import { useThemeMode } from './ThemeMode';
@@ -91,6 +92,7 @@ export function SiteLayout({
         />
       </Head>
       <div className="flex min-h-screen flex-col">
+        <PromoBanner />
         <header className="sticky top-0 z-11 border-b border-cladd-outline bg-cladd-bg">
           <div className="mx-auto flex h-14 max-w-[1440px] items-center justify-start gap-4 px-4 sm:px-6">
             {withSidebar && <HeaderSidebarToggle />}
